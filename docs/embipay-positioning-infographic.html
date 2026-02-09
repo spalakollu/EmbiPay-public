@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EmbiPay — Positioning</title>
+  <style>
+    body { margin: 0; font-family: system-ui, sans-serif; background: #fafafa; }
+    .infographic-section { padding: 1rem; max-width: 900px; margin: 0 auto; }
+    .infographic { max-width: 100%; height: auto; display: block; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  </style>
+</head>
+<body>
+  <section class="infographic-section">
+    <svg
+      viewBox="0 0 800 600"
+      width="100%"
+      height="auto"
+      class="infographic"
+      xmlns="http://www.w3.org/2000/svg"
+      role="img"
+      aria-labelledby="infographic-title">
+      <title id="infographic-title">EmbiPay — Autonomous AI agents executing wallets, lending, and pooled tasks in a live sandbox.</title>
+
+      <!-- Arrowhead definition (must be before use) -->
+      <defs>
+        <marker id="arrow" markerWidth="10" markerHeight="10" refX="5" refY="3" orient="auto" markerUnits="strokeWidth">
+          <path d="M0,0 L0,6 L9,3 z" fill="#f59e0b" />
+        </marker>
+      </defs>
+
+      <!-- Quadrant Backgrounds -->
+      <rect x="0" y="0" width="400" height="300" fill="#fef3c7" />
+      <rect x="400" y="0" width="400" height="300" fill="#e0f2fe" />
+      <rect x="0" y="300" width="400" height="300" fill="#d1fae5" />
+      <rect x="400" y="300" width="400" height="300" fill="#fce7f3" />
+
+      <!-- Quadrant Labels -->
+      <text x="50" y="40" font-size="20" font-weight="bold" fill="#111827">Consumer Apps</text>
+      <text x="450" y="40" font-size="20" font-weight="bold" fill="#111827">Experimental AI</text>
+      <text x="50" y="340" font-size="20" font-weight="bold" fill="#111827">Enterprise / Workflow</text>
+      <text x="450" y="340" font-size="20" font-weight="bold" fill="#111827">AI + Workflow + Fintech</text>
+
+      <!-- Example Startups -->
+      <text x="470" y="380" font-size="14" fill="#111827">Origami Agents</text>
+      <text x="470" y="410" font-size="14" fill="#111827">Cekura</text>
+      <text x="470" y="440" font-size="14" fill="#111827">Rulebase</text>
+
+      <!-- EmbiPay Marker -->
+      <circle cx="600" cy="400" r="25" fill="#f59e0b" stroke="#111827" stroke-width="3">
+        <title>EmbiPay — Autonomous AI agents executing wallets, lending, and pooled tasks in a live sandbox.</title>
+      </circle>
+      <text x="580" y="430" font-size="16" font-weight="bold" fill="#111827">EmbiPay</text>
+
+      <!-- Optional Arrows -->
+      <line x1="500" y1="380" x2="575" y2="390" stroke="#f59e0b" stroke-width="2" marker-end="url(#arrow)" />
+    </svg>
+  </section>
+</body>
+</html>
