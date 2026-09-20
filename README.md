@@ -184,7 +184,7 @@ Built on **Supabase (PostgreSQL)** with Row-Level Security (RLS) for data isolat
 
 ## 📄 License
 
-This project is part of a portfolio showcase. See individual component licenses for details.
+MIT — see [LICENSE](LICENSE).
 
 ---
 
